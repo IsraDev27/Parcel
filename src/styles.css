@@ -1,0 +1,151 @@
+/* Configuración Global */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Proxima Nova', -apple-system, Roboto, Arial, sans-serif;
+  /* Fuente similar a ML */
+  background-color: #ebebeb;
+  /* Gris claro de fondo */
+  color: #333;
+}
+
+.Main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* El contenedor que creas con JS: newItem.classList.add('Items') */
+.Items {
+  display: grid;
+  /* Cuadrícula responsiva: mínimo 220px por tarjeta */
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* Estilo de la Tarjeta */
+.Card {
+  background-color: #fff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  /* Quitamos padding aquí para que la imagen y el texto se controlen mejor */
+  overflow: hidden;
+  transition: box-shadow 0.2s ease-in-out;
+  cursor: pointer;
+  border: 1px solid #eee;
+}
+
+.Card:hover {
+  box-shadow: 0 7px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor de Imagen */
+.Card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  /* Evita que la imagen se deforme */
+  padding: 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+/* Contenedor de Texto (tu h2) */
+.Card h2 {
+  font-size: 14px;
+  font-weight: 300;
+  color: #666;
+  margin: 0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  /* Apila el título y el precio */
+  gap: 10px;
+}
+
+/* Estilo para el Precio (etiqueta <small> en tu JS) */
+.Card h2 small {
+  display: block;
+  font-size: 24px;
+  /* Precio grande */
+  font-weight: 400;
+  color: #333;
+  order: -1;
+  /* Mueve el precio ARRIBA del título si prefieres el estilo clásico */
+}
+
+/* Opcional: Estilo para "Envío gratis" si quieres agregarlo después */
+.Card::after {
+  content: "Envío gratis";
+  font-size: 13px;
+  font-weight: 600;
+  color: #18a8cc;
+  padding: 0 16px 16px 16px;
+}
+
+
+/* Animación de brillo */
+@keyframes shimmer {
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.skeleton {
+  background: #f6f7f8;
+  background-image: linear-gradient(to right, #f6f7f8 0%, #edeef1 20%, #f6f7f8 40%, #f6f7f8 100%);
+  background-repeat: no-repeat;
+  background-size: 800px 400px;
+  display: inline-block;
+  position: relative;
+  animation: shimmer 1.5s infinite linear;
+}
+
+/* Estilos para los bloques del esqueleto */
+.skeleton-img {
+  width: 100%;
+  height: 200px;
+  margin-bottom: 15px;
+}
+
+.skeleton-title {
+  width: 80%;
+  height: 15px;
+  margin: 10px 16px;
+}
+
+.skeleton-price {
+  width: 40%;
+  height: 25px;
+  margin: 10px 16px;
+}
+
+/* Botón "Ver más" estilo Mercado Libre */
+.btn-load-more {
+  display: block;
+  width: 200px;
+  margin: 30px auto;
+  padding: 12px;
+  background-color: #3483fa;
+  color: white;
+  text-align: center;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-load-more:hover {
+  background-color: #2968c8;
+}

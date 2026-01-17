@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: #333;
+  background-color: #ebebeb;
+  margin: 0;
+  font-family: Proxima Nova, -apple-system, Roboto, Arial, sans-serif;
+}
+
+.Main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.Items {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  display: grid;
+}
+
+.Card {
+  cursor: pointer;
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  flex-direction: column;
+  padding: 0;
+  transition: box-shadow .2s ease-in-out;
+  display: flex;
+  overflow: hidden;
+}
+
+.Card:hover {
+  box-shadow: 0 7px 15px #0000001a;
+}
+
+.Card img {
+  object-fit: contain;
+  background-color: #fff;
+  border-bottom: 1px solid #f5f5f5;
+  width: 100%;
+  height: 200px;
+  padding: 20px;
+}
+
+.Card h2 {
+  color: #666;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 16px;
+  font-size: 14px;
+  font-weight: 300;
+  display: flex;
+}
+
+.Card h2 small {
+  color: #333;
+  order: -1;
+  font-size: 24px;
+  font-weight: 400;
+  display: block;
+}
+
+.Card:after {
+  content: "Envío gratis";
+  color: #18a8cc;
+  padding: 0 16px 16px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.skeleton {
+  background: #f6f7f8 linear-gradient(to right, #f6f7f8 0%, #edeef1 20%, #f6f7f8 40% 100%) 0 0 / 800px 400px no-repeat;
+  animation: 1.5s linear infinite shimmer;
+  display: inline-block;
+  position: relative;
+}
+
+.skeleton-img {
+  width: 100%;
+  height: 200px;
+  margin-bottom: 15px;
+}
+
+.skeleton-title {
+  width: 80%;
+  height: 15px;
+  margin: 10px 16px;
+}
+
+.skeleton-price {
+  width: 40%;
+  height: 25px;
+  margin: 10px 16px;
+}
+
+.btn-load-more {
+  color: #fff;
+  text-align: center;
+  cursor: pointer;
+  background-color: #3483fa;
+  border: none;
+  border-radius: 6px;
+  width: 200px;
+  margin: 30px auto;
+  padding: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .2s;
+  display: block;
+}
+
+.btn-load-more:hover {
+  background-color: #2968c8;
+}
+/*# sourceMappingURL=Parcel.4d663569.css.map */
